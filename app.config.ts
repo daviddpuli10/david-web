@@ -66,6 +66,10 @@ export default createApp({
           // @ts-ignore
           server: {
             allowedHosts: true,
+            watch: {
+              usePolling: true,
+              interval: 1000,
+            },
           },
         }),
         tsConfigPaths({

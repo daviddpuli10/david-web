@@ -3,19 +3,10 @@ import { FileText, FileSpreadsheet } from "lucide-react";
 export function ProyectosContent() {
   return (
     <div id="investment-ideas">
-      {/* Hero Section */}
-      <section className="bg-brand-navy text-brand-white py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h1 className="text-5xl font-serif font-bold mb-6">Investment Ideas</h1>
-          <p className="text-xl text-brand-off-white max-w-3xl font-sans">
-            In-depth equity analysis and financial models from Arcanix Fund research
-          </p>
-        </div>
-      </section>
-
       {/* Featured Research Section */}
       <section className="py-20 bg-brand-off-white">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <h2 className="text-4xl font-serif font-bold text-brand-navy mb-10">Equity Research</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {/* ISP Equity Research Report Card */}
             <div className="bg-brand-white rounded-xl p-8 hover:shadow-xl transition-all duration-300 border-2 border-transparent hover:border-brand-green">

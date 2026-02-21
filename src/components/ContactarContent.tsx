@@ -45,19 +45,10 @@ export function ContactarContent() {
 
   return (
     <div id="contactar">
-      {/* Hero Section */}
-      <section className="bg-brand-navy text-brand-white py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h1 className="text-5xl font-serif font-bold mb-6">Contact</h1>
-          <p className="text-xl text-brand-off-white max-w-3xl font-sans">
-            Interested in investment research, financial modeling, or just want to connect? I'm always open to conversations about markets and opportunities.
-          </p>
-        </div>
-      </section>
-
       {/* Contact Info & Form */}
       <section className="py-20 bg-brand-white">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <h2 className="text-4xl font-serif font-bold text-brand-navy mb-10">About Me</h2>
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
             {/* Contact Information */}
             <div className="lg:col-span-1">

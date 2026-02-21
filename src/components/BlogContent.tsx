@@ -29,23 +29,11 @@ export function BlogContent() {
 
   return (
     <div id="blog">
-      {/* Hero Section */}
-      <section className="bg-brand-navy text-brand-white py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <p className="text-sm font-sans font-medium tracking-wider uppercase text-brand-green-light mb-3">
-            Research & Commentary
-          </p>
-          <h1 className="text-5xl font-serif font-bold mb-6">Market Insights</h1>
-          <p className="text-xl text-brand-off-white max-w-3xl font-sans">
-            Original analysis, investment ideas, and notes on books that shaped how I think about markets.
-          </p>
-        </div>
-      </section>
-
       {/* Featured Article */}
       {featuredArticle && (
         <section className="py-12 bg-brand-white">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <h2 className="text-4xl font-serif font-bold text-brand-navy mb-8">Market Insights</h2>
             <div className="bg-brand-off-white rounded-2xl overflow-hidden shadow-2xl hover:shadow-3xl transition-all duration-300">
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-0">
                 <div className="relative h-64 lg:h-auto bg-gradient-to-br from-gray-900 to-brand-navy">

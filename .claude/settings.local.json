@@ -2,7 +2,8 @@
   "permissions": {
     "allow": [
       "Bash(echo:*)",
-      "Bash(cd C:\\\\Users\\\\hp\\\\Downloads\\\\david web:*)"
+      "Bash(cd C:\\\\Users\\\\hp\\\\Downloads\\\\david web:*)",
+      "Bash(cmd /c \"set NODE_ENV=development && npx tsx --env-file=.env src/server/scripts/seed-blog.ts 2>&1\")"
     ]
   }
 }

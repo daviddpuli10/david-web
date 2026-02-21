@@ -52,23 +52,13 @@ function HerramientasPage() {
 
   return (
     <PageLayout>
-      {/* Hero Section */}
-      <section className="bg-brand-navy text-brand-white py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h1 className="text-5xl font-serif font-bold mb-6">Research & Tools</h1>
-          <p className="text-xl text-brand-off-white max-w-3xl font-sans">
-            Financial models, valuation tools, and equity research — built to think through investment decisions.
-          </p>
-        </div>
-      </section>
-
-      {/* Interactive Tools Section */}
+      {/* Financial Tools Section */}
       <section className="py-20 bg-brand-white">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-serif font-bold text-brand-navy mb-4">Interactive Tools</h2>
+            <h2 className="text-4xl font-serif font-bold text-brand-navy mb-4">Financial Tools</h2>
             <p className="text-xl text-brand-text-secondary max-w-3xl mx-auto font-sans">
-              Quantitative tools for investment analysis, risk management, and valuation
+              Quantitative models and valuation tools — built to think through investment decisions.
             </p>
           </div>
 

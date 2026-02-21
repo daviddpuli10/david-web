@@ -328,199 +328,200 @@ That is the real lesson from the great global macro managers: macro context is n
     publishedAt: new Date(new Date().getTime() - 8 * 24 * 60 * 60 * 1000),
   },
   {
-    title: "El Apalancamiento en los Mercados Financieros: La Herramienta que Multiplica Retornos y Riesgos",
+    title: "Leverage in Financial Markets: The Tool That Multiplies Returns and Risks",
     slug: "apalancamiento-mercados-financieros",
+    image: "/Leverage.jpg",
     excerpt:
-      "Un análisis profundo sobre el apalancamiento financiero: cómo funciona, por qué los inversores más sofisticados lo utilizan, y por qué puede destruir capital tan rápido como lo crea.",
-    content: `# El Apalancamiento en los Mercados Financieros: La Herramienta que Multiplica Retornos y Riesgos
+      "A deep analysis of financial leverage: how it works, why the most sophisticated investors use it, and why it can destroy capital as fast as it creates it.",
+    content: `# Leverage in Financial Markets: The Tool That Multiplies Returns and Risks
 
-## ¿Qué Es el Apalancamiento?
+## What Is Leverage?
 
-El apalancamiento financiero es, en su esencia más simple, **la utilización de capital prestado para amplificar el retorno potencial de una inversión**. Es la diferencia entre invertir 100.000€ de tu propio capital y invertir 100.000€ propios más 400.000€ prestados para controlar una posición de 500.000€.
+Financial leverage is, at its simplest, **the use of borrowed capital to amplify the potential return on an investment**. It is the difference between investing €100,000 of your own capital and investing €100,000 of your own money plus €400,000 in borrowed funds to control a €500,000 position.
 
-La palabra "apalancamiento" viene de la palanca física: una pequeña fuerza aplicada en un extremo genera una fuerza mucho mayor en el otro extremo. En finanzas, una pequeña cantidad de capital propio puede controlar una posición mucho mayor mediante deuda o derivados.
+The word "leverage" comes from the physical lever: a small force applied at one end generates a much greater force at the other. In finance, a small amount of equity capital can control a much larger position through debt or derivatives.
 
-Lo que hace al apalancamiento simultáneamente poderoso y peligroso es que **amplifica tanto las ganancias como las pérdidas**. Un activo que sube un 10% genera un retorno del 50% sobre tu capital si estás apalancado 5x. Pero ese mismo activo cayendo un 10% destruye el 50% de tu capital. Y una caída del 20% te deja en quiebra técnica.
+What makes leverage simultaneously powerful and dangerous is that **it amplifies both gains and losses**. An asset that rises 10% generates a 50% return on your capital if you are leveraged 5x. But that same asset falling 10% destroys 50% of your capital. And a 20% decline leaves you technically insolvent.
 
-## Los Mecanismos del Apalancamiento
+## The Mechanisms of Leverage
 
-### Apalancamiento Mediante Deuda
+### Debt-Based Leverage
 
-La forma más directa de apalancamiento es **pedir prestado para invertir**. Compras acciones, bonos, o inmuebles utilizando una combinación de capital propio (equity) y capital prestado (debt). El coste de la deuda es fijo (el tipo de interés), pero el retorno del activo es variable.
+The most direct form of leverage is **borrowing to invest**. You buy equities, bonds, or real estate using a combination of your own capital (equity) and borrowed capital (debt). The cost of debt is fixed (the interest rate), but the return on the asset is variable.
 
-La matemática es simple:
+The arithmetic is straightforward:
 
-- Inviertes 100.000€ propios + 400.000€ prestados al 5% anual
-- Compras un activo por 500.000€ que genera un retorno del 12% anual
-- Retorno bruto: 60.000€
-- Coste de la deuda: 20.000€ (5% sobre 400.000€)
-- Retorno neto: 40.000€
-- **ROE (Return on Equity): 40% sobre tu capital de 100.000€**
+- You invest €100,000 of your own money + €400,000 borrowed at 5% per year
+- You buy an asset worth €500,000 that generates a 12% annual return
+- Gross return: €60,000
+- Cost of debt: €20,000 (5% on €400,000)
+- Net return: €40,000
+- **ROE (Return on Equity): 40% on your €100,000 of capital**
 
-Sin apalancamiento, tu retorno habría sido el 12% del activo. Con apalancamiento 5x, has convertido un 12% en un 40%. Esto es lo que hace que el apalancamiento sea tan atractivo.
+Without leverage, your return would have been the asset's 12%. With 5x leverage, you have turned 12% into 40%. This is what makes leverage so attractive.
 
-El problema aparece cuando el activo cae:
+The problem emerges when the asset falls:
 
-- El activo cae un 10% → pierdes 50.000€
-- Todavía debes pagar el interés: 20.000€
-- Pérdida total: 70.000€
-- **ROE: -70% sobre tu capital**
+- Asset falls 10% → you lose €50,000
+- You still owe the interest: €20,000
+- Total loss: €70,000
+- **ROE: -70% on your capital**
 
-Un movimiento del 10% en el activo se ha convertido en una pérdida del 70% de tu capital. Esto es lo que hace que el apalancamiento sea tan peligroso.
+A 10% move in the asset has become a 70% loss of your capital. This is what makes leverage so dangerous.
 
-### Apalancamiento Mediante Derivados
+### Derivatives-Based Leverage
 
-La segunda forma de apalancamiento — y la más utilizada por hedge funds y traders profesionales — es mediante **derivados: futuros, opciones, swaps, CFDs**.
+The second form of leverage — and the one most used by hedge funds and professional traders — is through **derivatives: futures, options, swaps, CFDs**.
 
-Un contrato de futuros sobre el S&P 500, por ejemplo, requiere depositar sólo un margen inicial del 5-10% del valor nocional del contrato. Con 10.000€ puedes controlar una exposición de 100.000€ o más. El apalancamiento implícito es 10x o superior.
+A futures contract on the S&P 500, for example, requires depositing only an initial margin of 5-10% of the notional value of the contract. With €10,000 you can control exposure of €100,000 or more. The implied leverage is 10x or higher.
 
-Las opciones ofrecen apalancamiento aún más extremo. Una call option sobre una acción te da el derecho (no la obligación) de comprar esa acción a un precio determinado. Si la acción sube significativamente, el valor de la opción puede multiplicarse por 5x, 10x, o más, mientras que tu pérdida máxima está limitada a la prima pagada.
+Options offer even more extreme leverage. A call option on a stock gives you the right (not the obligation) to buy that stock at a specified price. If the stock rises significantly, the option's value can multiply by 5x, 10x, or more, while your maximum loss is limited to the premium paid.
 
-Este tipo de apalancamiento es más complejo porque introduce **no linealidad**: el comportamiento de la posición no es proporcional al movimiento del subyacente. Las opciones tienen gamma, theta, vega — variables que afectan al valor de la posición de formas que la deuda simple no tiene.
+This form of leverage is more complex because it introduces **non-linearity**: the behaviour of the position is not proportional to the move in the underlying. Options have gamma, theta, vega — variables that affect the position's value in ways that simple debt does not.
 
-### Apalancamiento Operativo
+### Operating Leverage
 
-Existe una tercera forma de apalancamiento que es menos obvia pero igual de importante: el **apalancamiento operativo**. Esto no es deuda financiera, sino la estructura de costes fijos versus variables de un negocio.
+There is a third form of leverage that is less obvious but equally important: **operating leverage**. This is not financial debt, but rather the structure of fixed versus variable costs in a business.
 
-Una empresa con altos costes fijos (plantas industriales, infraestructura tecnológica, salarios fijos) y bajos costes variables tiene alto apalancamiento operativo. Un incremento del 10% en ventas puede traducirse en un incremento del 30-40% en beneficios operativos, porque los costes fijos se diluyen.
+A company with high fixed costs (industrial plants, technology infrastructure, fixed salaries) and low variable costs has high operating leverage. A 10% increase in sales can translate into a 30-40% increase in operating profit, because the fixed costs are diluted.
 
-Las aerolíneas son el ejemplo clásico: los costes de mantener la flota, el personal, y las rutas son mayormente fijos. Cada pasajero adicional en un vuelo que ya está programado cae casi íntegramente al margen operativo. Pero en una recesión, cuando la ocupación cae, las pérdidas se aceleran porque los costes fijos permanecen.
+Airlines are the classic example: the costs of maintaining the fleet, staff, and routes are mostly fixed. Each additional passenger on an already-scheduled flight falls almost entirely to the operating margin. But in a recession, when load factors fall, losses accelerate because fixed costs remain.
 
-## Por Qué los Inversores Sofisticados Utilizan Apalancamiento
+## Why Sophisticated Investors Use Leverage
 
-### Amplificar Retornos en Estrategias con Alta Convicción
+### Amplifying Returns in High-Conviction Strategies
 
-La razón más obvia para utilizar apalancamiento es **amplificar retornos cuando tienes alta convicción en una tesis de inversión**. Si has identificado una oportunidad con asimetría favorable — alta probabilidad de éxito, retorno potencial significativo, riesgo limitado — el apalancamiento te permite dimensionar la posición de forma que el impacto en el portfolio sea material.
+The most obvious reason to use leverage is **amplifying returns when you have high conviction in an investment thesis**. If you have identified an opportunity with favourable asymmetry — high probability of success, significant return potential, limited downside — leverage allows you to size the position so that its impact on the portfolio is material.
 
-Esto es lo que hacen los hedge funds de event-driven: identifican situaciones especiales (fusiones, reestructuraciones, spin-offs) donde el análisis fundamental sugiere que el mercado está mal valorando el resultado. Utilizan apalancamiento moderado (2-3x) para convertir una oportunidad del 15-20% en un retorno del 30-50% sobre el capital.
+This is what event-driven hedge funds do: they identify special situations (mergers, restructurings, spin-offs) where fundamental analysis suggests the market is mispricing the outcome. They use moderate leverage (2-3x) to turn a 15-20% opportunity into a 30-50% return on capital.
 
-### Eficiencia de Capital
+### Capital Efficiency
 
-El apalancamiento permite **desplegar capital de forma más eficiente**. En lugar de tener 1 millón de euros en efectivo generando un 3% en depósitos, puedes mantener 200.000€ como margen, controlar posiciones por valor de 1 millón mediante futuros, y tener 800.000€ invertidos en bonos del Tesoro generando un 4%.
+Leverage enables **more efficient capital deployment**. Instead of holding €1 million in cash generating 3% in deposits, you can maintain €200,000 as margin, control positions worth €1 million through futures, and have €800,000 invested in Treasuries generating 4%.
 
-Esto es arbitraje de base, carry trade, y estrategias de relative value — todas dependen de la capacidad de aislar el retorno específico que buscas (el spread entre dos activos, el carry de una divisa) sin inmovilizar capital innecesariamente en la posición.
+This is basis arbitrage, carry trade, and relative value strategies — all of which depend on the ability to isolate the specific return you seek (the spread between two assets, the carry of a currency) without unnecessarily tying up capital in the position.
 
-### Cobertura y Gestión de Riesgo
+### Hedging and Risk Management
 
-Paradójicamente, el apalancamiento también se utiliza para **reducir riesgo**. Un portfolio de acciones europeas puede cubrirse vendiendo futuros sobre el Euro Stoxx 50. Esto introduce apalancamiento técnico (posición corta en futuros), pero el efecto neto es reducir la exposición al riesgo de mercado.
+Paradoxically, leverage is also used to **reduce risk**. A portfolio of European equities can be hedged by selling Euro Stoxx 50 futures. This introduces technical leverage (a short position in futures), but the net effect is to reduce exposure to market risk.
 
-Los fondos de pensiones y aseguradoras utilizan derivados con apalancamiento implícito para gestionar duration risk, currency risk, y equity risk de forma más eficiente que comprando y vendiendo los activos subyacentes.
+Pension funds and insurance companies use derivatives with implicit leverage to manage duration risk, currency risk, and equity risk more efficiently than buying and selling the underlying assets.
 
-## Los Riesgos del Apalancamiento: Por Qué Destruye Capital
+## The Risks of Leverage: Why It Destroys Capital
 
-### Margin Calls y Liquidaciones Forzosas
+### Margin Calls and Forced Liquidations
 
-El primer riesgo — y el más brutal — es la **liquidación forzosa**. Cuando utilizas apalancamiento mediante deuda o derivados, tu broker o contraparte requiere que mantengas un nivel mínimo de capital (margen de mantenimiento). Si el valor de tu posición cae por debajo de ese nivel, recibes una margin call: o aportas más capital, o tu posición se liquida automáticamente.
+The first risk — and the most brutal — is **forced liquidation**. When you use leverage through debt or derivatives, your broker or counterparty requires you to maintain a minimum level of capital (maintenance margin). If the value of your position falls below that level, you receive a margin call: either contribute more capital, or your position is automatically liquidated.
 
-Esto es lo que destruyó a Long-Term Capital Management en 1998. LTCM tenía posiciones por valor de más de 100.000 millones de dólares con un capital de apenas 4.000 millones — apalancamiento superior a 25x. Cuando la crisis rusa provocó movimientos extremos en los mercados de bonos, las pérdidas se aceleraron, los bancos exigieron más colateral, y LTCM no pudo cumplir. La liquidación forzosa de sus posiciones amplificó la crisis.
+This is what destroyed Long-Term Capital Management in 1998. LTCM held positions worth over $100 billion with capital of barely $4 billion — leverage of more than 25x. When the Russian crisis caused extreme moves in bond markets, losses accelerated, banks demanded more collateral, and LTCM could not comply. The forced liquidation of its positions amplified the crisis.
 
-El problema es que las liquidaciones forzosas ocurren exactamente en el peor momento: cuando el mercado está cayendo, cuando la volatilidad es máxima, cuando la liquidez ha desaparecido. Vendes al peor precio posible porque no tienes opción.
+The problem is that forced liquidations happen at exactly the worst moment: when the market is falling, when volatility is at its peak, when liquidity has disappeared. You sell at the worst possible price because you have no choice.
 
-### El Coste de la Deuda en Entornos de Tipos Altos
+### The Cost of Debt in High-Rate Environments
 
-El segundo riesgo es que **el coste del apalancamiento no es constante**. Si has construido una estrategia que funciona con tipos al 2%, y los tipos suben al 5%, el carry de tu deuda se ha más que duplicado. Estrategias que eran rentables dejan de serlo. Posiciones que podías mantener indefinidamente se vuelven insostenibles.
+The second risk is that **the cost of leverage is not constant**. If you have built a strategy that works at 2% rates, and rates rise to 5%, the carry on your debt has more than doubled. Strategies that were profitable cease to be so. Positions you could hold indefinitely become unsustainable.
 
-Esto es exactamente lo que ocurrió en 2022-2023. Hedge funds que operaban con apalancamiento moderado en estrategias de carry trade, relative value, y long-short equity vieron cómo el coste de financiación se disparaba mientras los activos caían. El resultado: drawdowns del 20-30% en fondos que históricamente tenían volatilidad del 8-10%.
+This is exactly what happened in 2022-2023. Hedge funds operating with moderate leverage in carry trade, relative value, and long-short equity strategies saw their funding costs spike while assets fell. The result: drawdowns of 20-30% in funds that historically had 8-10% volatility.
 
-### Correlaciones que Cambian en Crisis
+### Correlations That Change in Crises
 
-El tercer riesgo — más sutil pero igual de peligroso — es que **las correlaciones entre activos cambian radicalmente en periodos de estrés**. Estrategias que dependen de que dos activos mantengan una relación estable (pairs trading, arbitraje estadístico, long-short) colapsan cuando esa relación se rompe.
+The third risk — more subtle but equally dangerous — is that **correlations between assets change radically in periods of stress**. Strategies that depend on two assets maintaining a stable relationship (pairs trading, statistical arbitrage, long-short) collapse when that relationship breaks.
 
-En marzo de 2020, durante el pánico inicial de COVID, prácticamente todos los activos cayeron simultáneamente. Acciones, bonos corporativos, commodities, divisas emergentes — todo vendido al mismo tiempo. Las estrategias diversificadas que asumían correlaciones bajas entre asset classes descubrieron que en una liquidación global, todo está correlacionado a 1.
+In March 2020, during the initial COVID panic, virtually all assets fell simultaneously. Equities, corporate bonds, commodities, emerging market currencies — everything sold at the same time. Diversified strategies that assumed low correlations between asset classes discovered that in a global liquidation, everything is correlated to 1.
 
-Cuando tienes apalancamiento, no puedes esperar a que las correlaciones vuelvan a la normalidad. Las margin calls te fuerzan a liquidar inmediatamente, cristalizando pérdidas que, sin apalancamiento, podrías haber aguantado.
+When you have leverage, you cannot wait for correlations to return to normal. Margin calls force you to liquidate immediately, crystallising losses that, without leverage, you could have weathered.
 
-## Apalancamiento en Diferentes Clases de Activos
+## Leverage Across Asset Classes
 
-### Acciones y Equity Long-Short
+### Equities and Equity Long-Short
 
-El apalancamiento típico en equity long-short hedge funds es **2-3x gross exposure**. Esto significa que si el fondo tiene 100 millones de capital, puede tener 150 millones en posiciones largas y 100 millones en posiciones cortas, para una exposición bruta de 250 millones (2.5x) y una exposición neta de 50 millones (0.5x long).
+Typical leverage in equity long-short hedge funds is **2-3x gross exposure**. This means that if the fund has €100 million in capital, it may have €150 million in long positions and €100 million in short positions, for a gross exposure of €250 million (2.5x) and net exposure of €50 million (0.5x long).
 
-Este nivel de apalancamiento es considerado moderado. Permite amplificar retornos sin crear un riesgo de ruina excesivo. Los mejores fondos long-short generan retornos del 10-15% anual con volatilidad del 8-12%, significativamente mejor que el ratio Sharpe de mercados equity sin apalancamiento.
+This level of leverage is considered moderate. It allows returns to be amplified without creating excessive ruin risk. The best long-short funds generate returns of 10-15% per year with 8-12% volatility, significantly better than the Sharpe ratio of unlevered equity markets.
 
-### Renta Fija y Fixed Income Arbitrage
+### Fixed Income and Fixed Income Arbitrage
 
-Los hedge funds de fixed income arbitrage operan con apalancamiento mucho más alto: **10-20x es común, y algunos llegan a 30x o más**. La razón es que los spreads en renta fija son muy pequeños — 20-50 puntos básicos en muchos casos — y sólo mediante apalancamiento significativo esos spreads se convierten en retornos materiales.
+Fixed income arbitrage hedge funds operate with much higher leverage: **10-20x is common, and some reach 30x or more**. The reason is that spreads in fixed income are very small — 20-50 basis points in many cases — and only through significant leverage do those spreads become material returns.
 
-LTCM, como mencioné, operaba con más de 25x. Citadel, uno de los hedge funds más grandes del mundo, utiliza apalancamiento sustancial en sus estrategias de relative value en bonos. La clave es que el apalancamiento es sostenible sólo si las posiciones son verdaderamente líquidas y las correlaciones son estables — asunciones que fallan precisamente cuando más las necesitas.
+LTCM, as mentioned, operated with more than 25x. Citadel, one of the world's largest hedge funds, uses substantial leverage in its bond relative value strategies. The key is that leverage is sustainable only if positions are genuinely liquid and correlations are stable — assumptions that fail precisely when you need them most.
 
-### Divisas y Forex Trading
+### Currencies and Forex Trading
 
-El mercado de divisas es donde el apalancamiento alcanza niveles más extremos. Los brokers retail ofrecen apalancamiento de **50x, 100x, o incluso 500x** en algunos casos. Con 1.000€ puedes controlar una posición de 100.000€ en EUR/USD.
+The currency market is where leverage reaches its most extreme levels. Retail brokers offer leverage of **50x, 100x, or even 500x** in some cases. With €1,000 you can control a €100,000 EUR/USD position.
 
-Este nivel de apalancamiento es, francamente, irresponsable para inversores retail. Un movimiento del 1% en el tipo de cambio — algo que ocurre múltiples veces al día — representa una ganancia o pérdida del 50-100% de tu capital. La mayoría de traders retail con este nivel de apalancamiento pierden todo su capital en cuestión de semanas o meses.
+This level of leverage is, frankly, irresponsible for retail investors. A 1% move in the exchange rate — something that happens multiple times a day — represents a gain or loss of 50-100% of your capital. Most retail traders with this level of leverage lose all their capital within weeks or months.
 
-Los traders institucionales de divisas utilizan apalancamiento también, pero de forma más sofisticada: estrategias de carry trade (pedir prestado en divisas de bajo tipo y prestar en divisas de alto tipo), arbitraje de tipos de interés, y posiciones direccionales basadas en análisis macro. Incluso así, el apalancamiento típico es 5-10x, no 100x.
+Institutional currency traders also use leverage, but more sophisticatedly: carry trade strategies (borrowing in low-rate currencies and lending in high-rate currencies), interest rate arbitrage, and directional positions based on macro analysis. Even so, typical leverage is 5-10x, not 100x.
 
-### Inmobiliario y Real Estate
+### Real Estate
 
-El sector inmobiliario es único porque el apalancamiento es **estructuralmente embebido en el modelo de negocio**. Comprar un inmueble con un 20% de entrada y 80% de hipoteca es apalancamiento 5x, pero es considerado conservador y prudente.
+Real estate is unique in that leverage is **structurally embedded in the business model**. Buying a property with 20% down and 80% mortgage is 5x leverage, but it is considered conservative and prudent.
 
-Los REITs (Real Estate Investment Trusts) y fondos de real estate operan típicamente con loan-to-value ratios del 50-60%, lo que implica apalancamiento 2-2.5x. Esto es sostenible porque los flujos de caja de alquileres son predecibles, los activos son tangibles y pueden refinanciarse, y el mercado inmobiliario tiene volatilidad mucho menor que equity markets.
+REITs (Real Estate Investment Trusts) and real estate funds typically operate with loan-to-value ratios of 50-60%, implying leverage of 2-2.5x. This is sustainable because rental cash flows are predictable, assets are tangible and can be refinanced, and the real estate market has much lower volatility than equity markets.
 
-El riesgo aparece cuando los tipos de interés suben rápidamente (como en 2022-2023) y el coste de refinanciar deuda existente se dispara, o cuando la demanda de alquileres cae (recesión, cambios demográficos) y los flujos de caja no cubren el servicio de la deuda.
+The risk appears when interest rates rise rapidly (as in 2022-2023) and the cost of refinancing existing debt spikes, or when rental demand falls (recession, demographic changes) and cash flows do not cover debt service.
 
-## Gestión de Riesgo: Cómo Utilizar Apalancamiento sin Destruir Capital
+## Risk Management: How to Use Leverage Without Destroying Capital
 
-### Dimensionamiento de Posiciones y Kelly Criterion
+### Position Sizing and the Kelly Criterion
 
-La primera regla de gestión de riesgo con apalancamiento es **dimensionar posiciones de forma que una pérdida individual no sea catastrófica**. El Kelly Criterion — una fórmula matemática que optimiza el tamaño de apuesta dado un edge probabilístico — sugiere que incluso con ventaja estadística, apostar más del 20-25% del capital en una sola posición es imprudente.
+The first rule of risk management with leverage is **sizing positions so that a single loss is not catastrophic**. The Kelly Criterion — a mathematical formula that optimises bet size given a probabilistic edge — suggests that even with a statistical advantage, betting more than 20-25% of capital on a single position is imprudent.
 
-Con apalancamiento, esto se vuelve aún más crítico. Si estás apalancado 3x y dimensionas cada posición al 10% del capital, una pérdida del 30% en esa posición (algo que puede ocurrir en días en mercados volátiles) representa una pérdida del 9% del capital total. Tres posiciones así y has perdido el 27% del capital. A partir de ahí, la recuperación se vuelve exponencialmente difícil.
+With leverage, this becomes even more critical. If you are leveraged 3x and size each position at 10% of capital, a 30% loss in that position (something that can happen in days in volatile markets) represents a 9% loss of total capital. Three such positions and you have lost 27% of capital. From there, recovery becomes exponentially harder.
 
-### Stop-Loss Discipline y Risk Limits
+### Stop-Loss Discipline and Risk Limits
 
-La segunda regla es tener **disciplina de stop-loss**. Con apalancamiento, no puedes permitirte "esperar a que la posición se recupere". Si una posición se mueve en tu contra más allá de un nivel predeterminado (típicamente 2-5% del capital), debes salir. Sin excepciones.
+The second rule is to have **stop-loss discipline**. With leverage, you cannot afford to "wait for the position to recover". If a position moves against you beyond a predetermined level (typically 2-5% of capital), you must exit. Without exceptions.
 
-Los hedge funds institucionales implementan esto mediante risk limits automatizados: si una posición pierde más de X%, se liquida automáticamente. Si el portfolio agregado pierde más de Y% en un día, se reduce el apalancamiento inmediatamente. Esto previene que una mala racha se convierta en una catástrofe.
+Institutional hedge funds implement this through automated risk limits: if a position loses more than X%, it is automatically liquidated. If the aggregate portfolio loses more than Y% in a day, leverage is immediately reduced. This prevents a bad run from becoming a catastrophe.
 
-### Diversificación y Descorrelación
+### Diversification and Decorrelation
 
-La tercera regla es **diversificar entre posiciones que no estén correlacionadas**. Si todas tus posiciones apalancadas están en el mismo sector, o todas dependen de la misma variable macro (tipos de interés bajos, por ejemplo), entonces no estás diversificado — estás concentrado.
+The third rule is **diversifying across uncorrelated positions**. If all your leveraged positions are in the same sector, or all depend on the same macro variable (low interest rates, for example), then you are not diversified — you are concentrated.
 
-Los mejores fondos multi-strategy construyen portfolios con exposiciones a equity long-short, relative value en renta fija, commodities, divisas, y event-driven — cada una con su propio perfil de riesgo. El apalancamiento agregado puede ser 3-4x, pero las posiciones individuales están suficientemente descorrelacionadas que el riesgo del portfolio es menor que la suma de los riesgos individuales.
+The best multi-strategy funds build portfolios with exposures to equity long-short, fixed income relative value, commodities, currencies, and event-driven — each with its own risk profile. Aggregate leverage may be 3-4x, but individual positions are sufficiently uncorrelated that portfolio risk is less than the sum of individual risks.
 
-### Stress Testing y Scenario Analysis
+### Stress Testing and Scenario Analysis
 
-La cuarta regla es **stress-testear el portfolio regularmente**. ¿Qué ocurre si los tipos suben 100 puntos básicos en un mes? ¿Qué ocurre si el mercado cae un 20% en una semana? ¿Qué ocurre si la correlación entre tus posiciones largas y cortas se rompe?
+The fourth rule is **stress-testing the portfolio regularly**. What happens if rates rise 100 basis points in a month? What happens if the market falls 20% in a week? What happens if the correlation between your long and short positions breaks?
 
-Bridgewater, el hedge fund más grande del mundo, tiene equipos enteros dedicados a scenario analysis. Simulan crisis históricas (2008, 2020, 1987) y preguntan: ¿habríamos sobrevivido con nuestro portfolio actual? Si la respuesta es no, reducen apalancamiento o ajustan posiciones antes de que la crisis ocurra.
+Bridgewater, the world's largest hedge fund, has entire teams dedicated to scenario analysis. They simulate historical crises (2008, 2020, 1987) and ask: would we have survived with our current portfolio? If the answer is no, they reduce leverage or adjust positions before the crisis occurs.
 
-## Regulación y Apalancamiento: El Debate Post-2008
+## Regulation and Leverage: The Post-2008 Debate
 
-### Basilea III y Requisitos de Capital Bancario
+### Basel III and Bank Capital Requirements
 
-Después de la crisis financiera de 2008, los reguladores globales implementaron **Basilea III**, un marco regulatorio que aumentó significativamente los requisitos de capital para bancos. Los bancos deben mantener un ratio de capital Tier 1 del 6% como mínimo, y un ratio de apalancamiento (leverage ratio) del 3%.
+After the 2008 financial crisis, global regulators implemented **Basel III**, a regulatory framework that significantly increased capital requirements for banks. Banks must maintain a minimum Tier 1 capital ratio of 6%, and a leverage ratio of 3%.
 
-Esto significa que un banco con 100.000 millones de activos debe tener al menos 3.000 millones de capital propio. El apalancamiento máximo permitido es, por tanto, 33x — todavía extraordinariamente alto, pero significativamente menor que los niveles pre-crisis, cuando algunos bancos operaban con apalancamiento superior a 50x.
+This means a bank with €100 billion in assets must hold at least €3 billion in equity capital. The maximum permitted leverage is therefore 33x — still extraordinarily high, but significantly lower than pre-crisis levels, when some banks operated with leverage above 50x.
 
-El impacto ha sido positivo: los bancos europeos y estadounidenses son significativamente más seguros hoy que en 2007. Pero el coste es que el retorno sobre equity ha caído — los ROEs del 20-25% que los bancos generaban antes de la crisis son ahora 10-15%. El apalancamiento era lo que permitía esos retornos extraordinarios.
+The impact has been positive: European and American banks are significantly safer today than in 2007. But the cost is that return on equity has fallen — the 20-25% ROEs that banks generated before the crisis are now 10-15%. Leverage was what enabled those extraordinary returns.
 
-### Regulación de Hedge Funds y Shadow Banking
+### Hedge Fund Regulation and Shadow Banking
 
-El segundo frente regulatorio post-2008 fue el intento de regular hedge funds y el llamado **shadow banking system** — entidades no bancarias que realizan funciones similares a bancos (apalancamiento, transformación de plazos) pero sin supervisión bancaria.
+The second post-2008 regulatory front was the attempt to regulate hedge funds and the so-called **shadow banking system** — non-bank entities that perform bank-like functions (leverage, maturity transformation) without banking supervision.
 
-La Dodd-Frank Act en Estados Unidos y AIFMD en Europa introdujeron requisitos de reporting, límites de apalancamiento, y obligaciones de transparencia para hedge funds. El impacto ha sido mixto: los fondos más grandes están ahora más regulados, pero el apalancamiento agregado en el sistema financiero no ha disminuido necesariamente — simplemente se ha desplazado a vehículos menos transparentes.
+The Dodd-Frank Act in the United States and AIFMD in Europe introduced reporting requirements, leverage limits, and transparency obligations for hedge funds. The impact has been mixed: the largest funds are now more regulated, but aggregate leverage in the financial system has not necessarily decreased — it has simply shifted to less transparent vehicles.
 
-### El Caso Archegos: Apalancamiento Oculto Mediante Swaps
+### The Archegos Case: Hidden Leverage Through Swaps
 
-En marzo de 2021, **Archegos Capital Management**, un family office gestionado por Bill Hwang, colapsó espectacularmente. Archegos había construido posiciones masivas en un puñado de acciones (ViacomCBS, Discovery, Baidu) utilizando total return swaps — derivados que permiten obtener exposición económica a una acción sin poseerla directamente.
+In March 2021, **Archegos Capital Management**, a family office managed by Bill Hwang, collapsed spectacularly. Archegos had built massive positions in a handful of stocks (ViacomCBS, Discovery, Baidu) using total return swaps — derivatives that provide economic exposure to a stock without directly owning it.
 
-El apalancamiento implícito era superior a 5x, posiblemente 8-10x en algunas posiciones. Cuando las acciones cayeron, los bancos que habían facilitado los swaps (Credit Suisse, Nomura, Morgan Stanley) exigieron más colateral. Archegos no pudo cumplir. Los bancos liquidaron las posiciones, generando pérdidas de más de 10.000 millones de dólares.
+The implied leverage was over 5x, possibly 8-10x in some positions. When the stocks fell, the banks that had facilitated the swaps (Credit Suisse, Nomura, Morgan Stanley) demanded more collateral. Archegos could not comply. The banks liquidated the positions, generating losses of more than $10 billion.
 
-Lo más preocupante es que este apalancamiento era **invisible para los reguladores**. Los swaps no aparecían en reportes públicos. Archegos no estaba clasificado como hedge fund y por tanto no estaba sujeto a límites de apalancamiento. El caso expuso que la regulación post-2008, aunque más estricta, todavía tiene agujeros significativos.
+Most concerningly, this leverage was **invisible to regulators**. The swaps did not appear in public reports. Archegos was not classified as a hedge fund and therefore was not subject to leverage limits. The case exposed that post-2008 regulation, while stricter, still has significant gaps.
 
-## Conclusión: El Apalancamiento es una Herramienta, No una Estrategia
+## Conclusion: Leverage Is a Tool, Not a Strategy
 
-El apalancamiento financiero es una de las herramientas más poderosas en los mercados. Utilizado correctamente — con disciplina, gestión de riesgo rigurosa, y comprensión profunda de los mecanismos subyacentes — puede amplificar retornos y mejorar la eficiencia de capital de forma significativa.
+Financial leverage is one of the most powerful tools in markets. Used correctly — with discipline, rigorous risk management, and deep understanding of the underlying mechanisms — it can amplify returns and improve capital efficiency significantly.
 
-Pero el apalancamiento no es una estrategia en sí mismo. No convierte una mala inversión en buena. No compensa la falta de edge o análisis fundamental. Y, sobre todo, **no perdona errores**.
+But leverage is not a strategy in itself. It does not turn a bad investment into a good one. It does not compensate for a lack of edge or fundamental analysis. And above all, **it does not forgive mistakes**.
 
-Los inversores más sofisticados del mundo — Bridgewater, Citadel, Renaissance Technologies — utilizan apalancamiento. Pero lo hacen con infraestructura institucional, sistemas de gestión de riesgo, y disciplina que la inmensa mayoría de inversores retail no tienen.
+The world's most sophisticated investors — Bridgewater, Citadel, Renaissance Technologies — use leverage. But they do so with institutional infrastructure, risk management systems, and discipline that the vast majority of retail investors do not have.
 
-Para el inversor individual, mi recomendación es clara: si vas a utilizar apalancamiento, hazlo de forma extremadamente conservadora (2x como máximo), sólo en posiciones de altísima convicción, y con stop-loss estrictos. Y si no estás absolutamente seguro de lo que estás haciendo, no lo utilices en absoluto.
+For the individual investor, my recommendation is clear: if you are going to use leverage, do so extremely conservatively (2x maximum), only in positions of the highest conviction, and with strict stop-losses. And if you are not absolutely certain of what you are doing, do not use it at all.
 
-El apalancamiento ha creado algunas de las mayores fortunas en la historia financiera. También ha destruido más capital que cualquier otra herramienta. La diferencia entre ambos resultados es, simplemente, disciplina.`,
+Leverage has created some of the greatest fortunes in financial history. It has also destroyed more capital than any other tool. The difference between the two outcomes is, simply, discipline.`,
     category: "Investment Ideas",
     author: "David Pulido",
     readTime: "14 min",
@@ -541,6 +542,7 @@ async function seedBlog() {
         excerpt: post.excerpt,
         content: post.content,
         category: post.category,
+        image: post.image,
         author: post.author,
         readTime: post.readTime,
         published: post.published,
