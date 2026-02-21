@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@400;700;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+
+  * {
+    @apply border-gray-200;
+  }
+
+  body {
+    @apply bg-brand-off-white text-brand-text-primary font-sans;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif font-bold;
+  }
+
+  h1 {
+    @apply text-brand-navy;
+  }
+
+  h2 {
+    @apply text-brand-navy;
+  }
+
+  h3 {
+    @apply text-brand-charcoal;
+  }
+}
+
+@layer components {
+  .section-background {
+    @apply bg-brand-white;
+  }
+
+  .section-background-alt {
+    @apply bg-brand-navy;
+  }
+
+  .button-primary {
+    @apply bg-brand-green text-brand-white border-none px-6 py-3 rounded-lg font-semibold font-sans transition-all duration-200 shadow-sm hover:shadow-md;
+  }
+
+  .button-primary:hover {
+    @apply bg-brand-green-light transform scale-105;
+  }
+
+  .button-primary:disabled {
+    @apply opacity-50 cursor-not-allowed;
+  }
+
+  .button-outline {
+    @apply bg-transparent text-brand-green border-2 border-brand-green px-6 py-3 rounded-lg font-semibold font-sans transition-all duration-200;
+  }
+
+  .button-outline:hover {
+    @apply bg-brand-green text-brand-white;
+  }
+
+  .button-outline:disabled {
+    @apply opacity-50 cursor-not-allowed;
+  }
+
+  .link-active {
+    @apply text-brand-green;
+  }
+
+  .nav-link {
+    @apply text-brand-charcoal hover:text-brand-green transition-colors duration-200 font-medium;
+  }
+
+  .nav-link-active {
+    @apply text-brand-green font-semibold;
+  }
+
+  /* Article-specific styles */
+  article.prose strong,
+  article.prose b {
+    @apply text-brand-green font-semibold;
+  }
+
+  article.prose h2 {
+    @apply block;
+  }
+
+  article.prose h3 {
+    @apply block;
+  }
+}

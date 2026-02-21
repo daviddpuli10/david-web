@@ -1,0 +1,112 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = "postgresql://postgres:postgres@postgres/app" // hardcoded because it's an internal docker connection
+}
+
+model ContactSubmission {
+  id        Int      @id @default(autoincrement())
+  createdAt DateTime @default(now())
+  name      String
+  email     String
+  subject   String
+  message   String   @db.Text
+}
+
+model AdminUser {
+  id        Int      @id @default(autoincrement())
+  createdAt DateTime @default(now())
+  username  String   @unique
+  password  String   // hashed password
+}
+
+model BlogPost {
+  id          Int       @id @default(autoincrement())
+  createdAt   DateTime  @default(now())
+  publishedAt DateTime?
+  published   Boolean   @default(false)
+  featured    Boolean   @default(false)
+  
+  title       String
+  slug        String    @unique
+  excerpt     String    @db.Text
+  content     String    @db.Text
+  category    String
+  image       String?
+  author      String    @default("Financial Expert")
+  readTime    String    @default("5 min")
+}
+
+model Project {
+  id          Int       @id @default(autoincrement())
+  createdAt   DateTime  @default(now())
+  publishedAt DateTime?
+  published   Boolean   @default(false)
+  
+  title        String
+  slug         String    @unique
+  category     String
+  client       String
+  description  String    @db.Text
+  challenge    String    @db.Text
+  solution     String[]
+  results      Json      // Array of {metric, value, change}
+  technologies String[]
+  image        String?
+  icon         String    @default("TrendingUp")
+  documents    String[]  @default([])
+  order        Int       @default(999)
+}
+
+model CVEducation {
+  id          Int      @id @default(autoincrement())
+  institution String
+  location    String
+  period      String
+  degree      String
+  details     String[]
+  order       Int      @default(0)
+}
+
+model CVExperience {
+  id           Int      @id @default(autoincrement())
+  position     String
+  company      String
+  location     String
+  period       String
+  achievements String[]
+  order        Int      @default(0)
+}
+
+model CVActivity {
+  id          Int      @id @default(autoincrement())
+  title       String
+  period      String
+  description String[]
+  order       Int      @default(0)
+}
+
+model CVCertification {
+  id    Int    @id @default(autoincrement())
+  name  String
+  order Int    @default(0)
+}
+
+model CVSkill {
+  id    Int    @id @default(autoincrement())
+  name  String
+  order Int    @default(0)
+}
+
+model CVLanguage {
+  id       Int    @id @default(autoincrement())
+  language String
+  level    String
+  order    Int    @default(0)
+}
